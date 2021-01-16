@@ -14,6 +14,7 @@ Income
 - Primary
   - Salary
   - Bonus
+
 Expense
 - FnB
   - Meals
